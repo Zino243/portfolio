@@ -17,8 +17,12 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   title: "Zino.dev - Portfolio",
-  description: "Portfolio de Zino - Desarrollador Junior especializado en React, Python, Kotlin y más",
-  generator: "v0.app",
+  description: "Portfolio de Zino - Desarrollador Junior",
+  icons: {
+    icon: [
+      { url: "/zino-logo-rounded.png"},
+    ],
+  },
 }
 
 export default function RootLayout({

@@ -4,6 +4,9 @@ import { useState, useEffect } from "react"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
+import { technologies } from "@/statics_data/technologies"
+import { projects } from "@/statics_data/projects" // Import projects data
+
 
 export default function Portfolio() {
   const [currentCommand, setCurrentCommand] = useState("")
@@ -29,43 +32,6 @@ export default function Portfolio() {
     return () => clearInterval(cursorTimer)
   }, [])
 
-  const technologies = [
-    { name: "React", icon: "⚛️", size: "24K", date: "Dec 15 2023" },
-    { name: "Tailwind CSS", icon: "🎨", size: "18K", date: "Nov 28 2023" },
-    { name: "Python", icon: "🐍", size: "32K", date: "Jan 10 2024" },
-    { name: "Flask", icon: "🌶️", size: "16K", date: "Dec 05 2023" },
-    { name: "Odoo", icon: "📊", size: "28K", date: "Oct 22 2023" },
-    { name: "Vert.x", icon: "⚡", size: "22K", date: "Nov 15 2023" },
-    { name: "Apache Camel", icon: "🐪", size: "26K", date: "Sep 30 2023" },
-    { name: "Kotlin", icon: "🎯", size: "30K", date: "Jan 08 2024" },
-    { name: "SQL", icon: "🗄️", size: "20K", date: "Dec 20 2023" },
-    { name: "Clean Code", icon: "✨", size: "14K", date: "Jan 12 2024" },
-    { name: "Angular", icon: "🅰️", size: "25K", date: "Nov 10 2023" },
-    { name: "React Native", icon: "📱", size: "23K", date: "Dec 01 2023" },
-    { name: "Next.js", icon: "▲", size: "27K", date: "Jan 05 2024" },
-    { name: "PostgreSQL", icon: "🐘", size: "21K", date: "Dec 18 2023" },
-    { name: "MySQL", icon: "🐬", size: "19K", date: "Nov 25 2023" },
-    { name: "Maven", icon: "📦", size: "17K", date: "Oct 15 2023" },
-  ]
-
-  const projects = [
-    {
-      title: "Proyecto Web Full-Stack",
-      description: "Aplicación web desarrollada con React y Flask, implementando autenticación y base de datos.",
-      tech: ["React", "Flask", "PostgreSQL"],
-    },
-    {
-      title: "API REST con Kotlin",
-      description: "Microservicio desarrollado con Vert.x y Kotlin, siguiendo principios de Clean Code.",
-      tech: ["Kotlin", "Vert.x", "Maven"],
-    },
-    {
-      title: "Dashboard Empresarial",
-      description: "Panel de control para gestión empresarial integrado con Odoo.",
-      tech: ["Angular", "Odoo", "SQL"],
-    },
-  ]
-
   return (
     <div className="min-h-screen bg-background">
       {/* Header Section */}
@@ -73,11 +39,7 @@ export default function Portfolio() {
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(233,30,99,0.1),transparent_70%)]" />
         <div className="container mx-auto px-4 py-16 relative z-10">
           <div className="text-center space-y-6">
-            {/* Logo placeholder */}
-            <div className="w-24 h-24 mx-auto mb-8">
-              <img src="/zino-logo.png" alt="Zino Logo" className="w-full h-full object-contain" />
-            </div>
-
+              <img src="/zino-logo-rounded.png" alt="Zino Logo" className="object-contain mx-auto mb-4" />
             <h1 className="text-6xl md:text-8xl font-bold font-[family-name:var(--font-space-grotesk)] glow-effect text-primary">
               Zino.dev
             </h1>
@@ -196,10 +158,10 @@ export default function Portfolio() {
                   </div>
                   <div className="mt-4 space-y-2">
                     <Button variant="outline" size="sm" className="w-full bg-transparent">
-                      Ver Demo
+                      <a href={project.demo}>Ver Demo</a>
                     </Button>
                     <Button variant="ghost" size="sm" className="w-full">
-                      Ver Código
+                      <a href={project.github}>Ver Código</a>
                     </Button>
                   </div>
                 </CardContent>
@@ -224,13 +186,13 @@ export default function Portfolio() {
             <CardContent className="space-y-4">
               <div className="font-mono text-sm space-y-2">
                 <p>
-                  <span className="text-secondary">email:</span> <span className="text-accent">zino@example.com</span>
+                  <span className="text-secondary">email:</span> <span className="text-accent">zino243.dev@gmail.com</span>
                 </p>
                 <p>
-                  <span className="text-secondary">linkedin:</span> <span className="text-accent">/in/zino-dev</span>
+                  <span className="text-secondary">linkedin:</span> <span className="text-accent"><a href="https://www.linkedin.com/in/aitor-sanchez-sanchez-cogolludo-565836243">linkedin</a></span>
                 </p>
                 <p>
-                  <span className="text-secondary">github:</span> <span className="text-accent">/zino-dev</span>
+                  <span className="text-secondary">github:</span> <span className="text-accent"><a href="https://github.com/zino243">github.com/zino243</a></span>
                 </p>
                 <p>
                   <span className="text-secondary">location:</span> <span className="text-accent">España</span>

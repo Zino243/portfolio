@@ -1,0 +1,17 @@
+export const technologies = [
+  { name: "React", icon: "⚛️", size: "24K", date: "--/--/--" },
+  { name: "Tailwind CSS", icon: "🎨", size: "18K", date: "--/--/--" },
+  { name: "Python", icon: "🐍", size: "32K", date: "--/--/--" },
+  { name: "Flask", icon: "🌶️", size: "16K", date: "--/--/--" },
+  { name: "Odoo", icon: "📊", size: "28K", date: "--/--/--" },
+  { name: "Vert.x", icon: "⚡", size: "22K", date: "--/--/--" },
+  { name: "Apache Camel", icon: "🐪", size: "26K", date: "--/--/--" },
+  { name: "Kotlin", icon: "🎯", size: "30K", date: "--/--/--" },
+  { name: "SQL", icon: "🗄️", size: "20K", date: "--/--/--" },
+  { name: "Clean Code", icon: "✨", size: "14K", date: "--/--/--" },
+  { name: "Angular", icon: "🅰️", size: "25K", date: "--/--/--" },
+  { name: "React Native", icon: "📱", size: "23K", date: "--/--/--" },
+  { name: "Next.js", icon: "▲", size: "27K", date: "--/--/--" },
+  { name: "PostgreSQL", icon: "🐘", size: "21K", date: "--/--/--" },
+  { name: "MySQL", icon: "🐬", size: "19K", date: "--/--/--" },
+  ]
